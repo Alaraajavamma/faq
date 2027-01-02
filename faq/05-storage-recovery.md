@@ -143,3 +143,41 @@ it. Sharing the connection from the desktop's own network settings instead does
 not work here, because recovery hands out the addresses on that cable itself.
 
 <!-- keywords: recovery internet, share connection, usb internet, no network in recovery, nat, apt in recovery -->
+
+## My phone starts but I never get a login screen. What can I do?
+
+If the system itself comes up but the screen stays dark or the login screen
+never appears, the same menu you get in recovery can be opened on the running
+system. Press and hold the assistant button, and keep holding it past the point
+where a normal long press would have done something. The menu appears on top of
+whatever is on the screen.
+
+It also comes up by itself when the login screen has failed to start, so on a
+phone that cannot draw a greeter at all you do not need to know the gesture.
+
+From there you can open a terminal on your own system, enable SSH to reach the
+phone from a computer, clear a failed login screen so it can start again, or
+reboot. SSH and the terminal ask for the username and password of an account
+that can administer the phone, typed on the phone's own screen, so the menu
+hands nothing to somebody who has only picked the phone up.
+
+Leaving the menu puts the phone back the way it was.
+
+<!-- keywords: no login screen, black screen, greeter, rescue menu, assistant button, long press, stuck boot -->
+
+## My phone says it started from the backup copy. What does that mean?
+
+The phone keeps a copy of a system that is known to start in its unused boot
+slot. If the phone's own boot image does not come up, the bootloader starts
+that copy instead, and the notice is there to say so, because nothing else on
+the screen would look any different.
+
+Nothing has been lost. Your system, your files and your settings are where they
+were, since only the boot image is involved.
+
+Choose Repair and the working copy is put back where the phone starts from, and
+the phone restarts into it. Choose Not now and the phone carries on from the
+copy, and the notice comes back the next time it starts, so the repair is not
+something you have to do at that moment.
+
+<!-- keywords: backup copy, rescue slot, repair, started from backup, boot slot, fell back -->
